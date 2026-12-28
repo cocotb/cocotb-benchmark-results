@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798316354134,
+  "lastUpdate": 1798433953542,
   "repoUrl": "https://github.com/cocotb/cocotb",
   "entries": {
     "Benchmark": [
@@ -70303,6 +70303,156 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.04475490713123238",
             "extra": "mean: 1.9662107206000201 sec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "dev.ktbarrett@gmail.com",
+            "name": "Kaleb Barrett",
+            "username": "ktbarrett"
+          },
+          "distinct": true,
+          "id": "e9a9249d5106a6aea4a1df8288ae6548f02bd7e1",
+          "message": "Bump peter-evans/create-pull-request from 8.1.3 to 8.1.4\n\nBumps [peter-evans/create-pull-request](https://github.com/peter-evans/create-pull-request) from 8.1.3 to 8.1.4.\n- [Release notes](https://github.com/peter-evans/create-pull-request/releases)\n- [Commits](https://github.com/peter-evans/create-pull-request/compare/3ffccacd46053766916f087ce41d627c0b8cf2d1...197560e40247a4a511e4a792e6dbcfbcabd37b03)\n\n---\nupdated-dependencies:\n- dependency-name: peter-evans/create-pull-request\n  dependency-version: 8.1.4\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+          "timestamp": "2026-12-27T23:39:34-05:00",
+          "tree_id": "ca550b1996c7af9312ef64561b5d663b0af06944",
+          "url": "https://github.com/cocotb/cocotb/commit/e9a9249d5106a6aea4a1df8288ae6548f02bd7e1"
+        },
+        "date": 1798433953232,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "test_matrix_multiplier.py::test_matrix_multiplier_icarus",
+            "value": 0.2136430421920555,
+            "unit": "iter/sec",
+            "range": "stddev: 0.02051942752157732",
+            "extra": "mean: 4.680704738799989 sec\nrounds: 5"
+          },
+          {
+            "name": "test_matrix_multiplier.py::test_matrix_multiplier_nvc",
+            "value": 0.3175742186699128,
+            "unit": "iter/sec",
+            "range": "stddev: 0.009359780739227557",
+            "extra": "mean: 3.148870220599997 sec\nrounds: 5"
+          },
+          {
+            "name": "test_packed_array/test_packed_array.py::test_packed_array_write_flat_2d",
+            "value": 2.1072538846322044,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0013131151098607157",
+            "extra": "mean: 474.55126660000815 msec\nrounds: 5"
+          },
+          {
+            "name": "test_packed_array/test_packed_array.py::test_packed_array_read_flat_2d",
+            "value": 1.9276429739906367,
+            "unit": "iter/sec",
+            "range": "stddev: 0.002537985848136065",
+            "extra": "mean: 518.768264400012 msec\nrounds: 5"
+          },
+          {
+            "name": "test_packed_array/test_packed_array.py::test_packed_array_write_indexed_2d",
+            "value": 3.5447629126479683,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0007395050976141025",
+            "extra": "mean: 282.1063142000071 msec\nrounds: 5"
+          },
+          {
+            "name": "test_packed_array/test_packed_array.py::test_packed_array_write_read_indexed_3d",
+            "value": 0.7936204183961535,
+            "unit": "iter/sec",
+            "range": "stddev: 0.003154981643394149",
+            "extra": "mean: 1.2600482255999963 sec\nrounds: 5"
+          },
+          {
+            "name": "test_packed_array/test_packed_array.py::test_packed_array_value_change_element_2d",
+            "value": 0.7997629350385641,
+            "unit": "iter/sec",
+            "range": "stddev: 0.012068731467552215",
+            "extra": "mean: 1.2503705238000067 sec\nrounds: 5"
+          },
+          {
+            "name": "test_packed_array/test_packed_array.py::test_packed_array_value_change_3d",
+            "value": 0.12102534187194879,
+            "unit": "iter/sec",
+            "range": "stddev: 0.09480526429839359",
+            "extra": "mean: 8.262732288400002 sec\nrounds: 5"
+          },
+          {
+            "name": "test_packed_array/test_packed_array.py::test_packed_array_value_change_bit_3d",
+            "value": 0.4281691639721762,
+            "unit": "iter/sec",
+            "range": "stddev: 0.002031624551632682",
+            "extra": "mean: 2.3355254982000133 sec\nrounds: 5"
+          },
+          {
+            "name": "test_packed_array/test_packed_array.py::test_packed_array_value_change_middle_3d",
+            "value": 0.4371823570924419,
+            "unit": "iter/sec",
+            "range": "stddev: 0.013154793725997725",
+            "extra": "mean: 2.28737501359999 sec\nrounds: 5"
+          },
+          {
+            "name": "test_packed_array/test_packed_array.py::test_packed_array_edge_storm_2d",
+            "value": 0.4533163840561616,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0025483921329545215",
+            "extra": "mean: 2.2059648297999956 sec\nrounds: 5"
+          },
+          {
+            "name": "test_packed_array/test_packed_array.py::test_packed_array_edge_storm_3d",
+            "value": 0.23720738154046395,
+            "unit": "iter/sec",
+            "range": "stddev: 0.010215956237027996",
+            "extra": "mean: 4.215720411000007 sec\nrounds: 5"
+          },
+          {
+            "name": "test_parameterize_perf/test_parameterize_perf.py::test_parameterize_perf_icarus",
+            "value": 1.010133876184148,
+            "unit": "iter/sec",
+            "range": "stddev: 0.007380173453946346",
+            "extra": "mean: 989.9677889999793 msec\nrounds: 5"
+          },
+          {
+            "name": "test_task_churn_perf/test_task_churn_perf.py::test_task_churn_typical",
+            "value": 3.4069185563861537,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0026495778416432605",
+            "extra": "mean: 293.5203713999954 msec\nrounds: 5"
+          },
+          {
+            "name": "test_task_churn_perf/test_task_churn_perf.py::test_task_churn_churn_random",
+            "value": 0.10943223463111652,
+            "unit": "iter/sec",
+            "range": "stddev: 0.050504701432194196",
+            "extra": "mean: 9.138075297199999 sec\nrounds: 5"
+          },
+          {
+            "name": "test_task_churn_perf/test_task_churn_perf.py::test_task_churn_resident_bulk",
+            "value": 0.042324609264238214,
+            "unit": "iter/sec",
+            "range": "stddev: 0.10656150742295761",
+            "extra": "mean: 23.626916287799986 sec\nrounds: 5"
+          },
+          {
+            "name": "test_task_churn_perf/test_task_churn_perf.py::test_task_churn_completion_storm",
+            "value": 0.050859739676173514,
+            "unit": "iter/sec",
+            "range": "stddev: 0.077575782255166",
+            "extra": "mean: 19.66191739019998 sec\nrounds: 5"
+          },
+          {
+            "name": "test_task_churn_perf/test_task_churn_perf.py::test_task_churn_fanout",
+            "value": 0.4815443338357358,
+            "unit": "iter/sec",
+            "range": "stddev: 0.014674020756181834",
+            "extra": "mean: 2.0766519918000315 sec\nrounds: 5"
           }
         ]
       }
